@@ -6,6 +6,10 @@ My hands-on cybersecurity learning journey focused on Networking, Linux, SOC / B
 
 - [SSH Authentication Log Triage](tools/ssh-log-triage/README.md) — offline Python utility to group failed SSH logins, record accepted logins, flag repeated failures, emit JSON reports, and run unit tests. Uses sanitized sample logs; no network requests or automatic blocking.
 
+## 🧰 Lab Environment Snapshot
+
+- [Cybersecurity lab environment — 2026-12-06](notes/lab-environment-2026-12-06.md) — recorded Kali Linux/Xfce setup, CyberLab storage, WSL2 Ubuntu/Docker Juice Shop lab, TryHackMe and HTB Academy context, plus evidence-handling rules. Version and disk figures are explicitly marked as last-recorded observations, not freshly verified.
+
 ## 🎯 Current Goal
 - **Target:** Cybersecurity / SOC / Blue Team internship
 - **Progress:** **Days 1–46 ✅ Complete**
